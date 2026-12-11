@@ -37,6 +37,17 @@
 >
 > This project has **no affiliated cryptocurrency, token, or paid sponsorship program**. Anything claiming otherwise is unauthorized and should be treated as a scam. The only ways to support the project are the Ko-fi link below and contributing on GitHub.
 
+## How it works
+
+![Architecture](architecture.svg)
+
+- You give it a job posting and your CV, which lives in cv/.
+- The scraper in job_scraper/ collects postings from LinkedIn and Indeed.
+- The /evaluate-job command scores the fit between the posting and your CV.
+- The /tailor-cv and /cover-letter commands rewrite your CV and letter for that job.
+- You get a tailored CV, a cover letter in cover_letters/, and interview practice.
+- Everything runs on your own machine, so your details stay with you.
+
 ## Does it actually work?
 
 I'm a geophysicist by training. When my position was cut in late 2025, I built this framework to run my own job search - the same `/scrape`, `/apply`, and `/interview` workflow in this repo, used weekly, on my own career. I was upfront about it with every employer I spoke to, and instead of counting against me, it usually sparked a genuine technical conversation.
